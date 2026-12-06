@@ -1,0 +1,49 @@
+optimizer   metric  runs  share_any_overtuning  runs_with_gain  median_rel_overtuning  share_rel_below_0.1  share_severe_rel_ge_1  share_final_worse_than_default  mean_overtuning
+       bo  logloss 225.0                 0.809           183.0                  0.035                0.656                  0.126                           0.253            0.025
+   random auc_loss 450.0                 0.558           264.0                  0.015                0.595                  0.148                           0.307            0.002
+   random    error 450.0                 0.464           253.0                  0.000                0.644                  0.154                           0.282            0.003
+   random  logloss 450.0                 0.584           333.0                  0.004                0.673                  0.087                           0.247            0.041
+
+  metric             scheme  runs  share_any_overtuning  runs_with_gain  median_rel_overtuning  share_rel_below_0.1  share_severe_rel_ge_1  share_final_worse_than_default  mean_overtuning
+auc_loss                cv5 150.0                 0.500           100.0                  0.000                0.680                  0.090                           0.227            0.001
+auc_loss            holdout 150.0                 0.547            84.0                  0.008                0.595                  0.143                           0.320            0.002
+auc_loss reshuffled_holdout 150.0                 0.627            80.0                  0.106                0.488                  0.225                           0.373            0.003
+   error                cv5 150.0                 0.507            90.0                  0.000                0.622                  0.144                           0.253            0.003
+   error            holdout 150.0                 0.333            85.0                  0.000                0.753                  0.106                           0.220            0.003
+   error reshuffled_holdout 150.0                 0.553            78.0                  0.004                0.551                  0.218                           0.373            0.004
+ logloss                cv5 150.0                 0.433           123.0                  0.000                0.837                  0.016                           0.113            0.006
+ logloss            holdout 150.0                 0.613           115.0                  0.004                0.678                  0.087                           0.253            0.034
+ logloss reshuffled_holdout 150.0                 0.707            95.0                  0.187                0.453                  0.179                           0.373            0.083
+
+learner  runs  share_any_overtuning  runs_with_gain  median_rel_overtuning  share_rel_below_0.1  share_severe_rel_ge_1  share_final_worse_than_default  mean_overtuning
+   enet 150.0                 0.560            76.0                  0.000                0.618                  0.184                           0.387            0.003
+    hgb 150.0                 0.480           133.0                  0.000                0.692                  0.060                           0.140            0.011
+    knn 150.0                 0.713           124.0                  0.025                0.685                  0.056                           0.213            0.108
+
+optimizer             scheme  runs  share_any_overtuning  runs_with_gain  median_rel_overtuning  share_rel_below_0.1  share_severe_rel_ge_1  share_final_worse_than_default  mean_overtuning
+       bo                cv5  75.0                 0.773            67.0                  0.013                0.746                  0.045                           0.120            0.007
+       bo            holdout  75.0                 0.867            62.0                  0.038                0.629                  0.145                           0.280            0.028
+       bo reshuffled_holdout  75.0                 0.787            54.0                  0.061                0.574                  0.204                           0.360            0.039
+   random                cv5  75.0                 0.400            63.0                  0.000                0.825                  0.032                           0.093            0.006
+   random            holdout  75.0                 0.573            59.0                  0.002                0.644                  0.085                           0.227            0.039
+   random reshuffled_holdout  75.0                 0.747            50.0                  0.106                0.480                  0.180                           0.387            0.098
+
+  metric        quantity           scheme_a           scheme_b  pairs  mean_a_minus_b  median_a_minus_b  a_larger  b_larger  p_wilcoxon  p_holm
+ logloss      overtuning            holdout                cv5    150          0.0278            0.0001        77        24      0.0000  0.0000
+ logloss final_test_loss            holdout                cv5    150          0.0421            0.0022        95        30      0.0000  0.0000
+ logloss      overtuning            holdout reshuffled_holdout    150         -0.0490           -0.0001        49        80      0.0005  0.0049
+ logloss final_test_loss            holdout reshuffled_holdout    150         -0.0537           -0.0035        43        99      0.0000  0.0000
+ logloss      overtuning reshuffled_holdout                cv5    150          0.0768            0.0028        97        24      0.0000  0.0000
+ logloss final_test_loss reshuffled_holdout                cv5    150          0.0958            0.0110       128        16      0.0000  0.0000
+   error      overtuning            holdout                cv5    150          0.0001            0.0000        37        51      0.5271  0.5271
+   error final_test_loss            holdout                cv5    150          0.0011            0.0000        61        58      0.1529  0.3058
+   error      overtuning            holdout reshuffled_holdout    150         -0.0010            0.0000        33        62      0.0344  0.1535
+   error final_test_loss            holdout reshuffled_holdout    150         -0.0014           -0.0001        45        75      0.0183  0.1281
+   error      overtuning reshuffled_holdout                cv5    150          0.0011            0.0000        59        44      0.0865  0.2595
+   error final_test_loss reshuffled_holdout                cv5    150          0.0026            0.0006        83        43      0.0001  0.0013
+auc_loss      overtuning            holdout                cv5    150          0.0010            0.0000        62        42      0.0015  0.0121
+auc_loss final_test_loss            holdout                cv5    150          0.0015            0.0003        85        39      0.0000  0.0000
+auc_loss      overtuning            holdout reshuffled_holdout    150         -0.0008            0.0000        49        68      0.0307  0.1535
+auc_loss final_test_loss            holdout reshuffled_holdout    150         -0.0012           -0.0004        55        84      0.0195  0.1281
+auc_loss      overtuning reshuffled_holdout                cv5    150          0.0018            0.0002        80        37      0.0000  0.0000
+auc_loss final_test_loss reshuffled_holdout                cv5    150          0.0028            0.0012       113        29      0.0000  0.0000

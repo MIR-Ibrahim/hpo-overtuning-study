@@ -1,0 +1,55 @@
+{
+  "n_evaluations_per_run": 50,
+  "n_runs_random": 450,
+  "n_runs_bo": 225,
+  "overall": [
+    {
+      "optimizer": "bo",
+      "metric": "logloss",
+      "runs": 225.0,
+      "share_any_overtuning": 0.8089,
+      "runs_with_gain": 183.0,
+      "median_rel_overtuning": 0.035,
+      "share_rel_below_0.1": 0.6557,
+      "share_severe_rel_ge_1": 0.1257,
+      "share_final_worse_than_default": 0.2533,
+      "mean_overtuning": 0.0249
+    },
+    {
+      "optimizer": "random",
+      "metric": "auc_loss",
+      "runs": 450.0,
+      "share_any_overtuning": 0.5578,
+      "runs_with_gain": 264.0,
+      "median_rel_overtuning": 0.0152,
+      "share_rel_below_0.1": 0.5947,
+      "share_severe_rel_ge_1": 0.1477,
+      "share_final_worse_than_default": 0.3067,
+      "mean_overtuning": 0.0018
+    },
+    {
+      "optimizer": "random",
+      "metric": "error",
+      "runs": 450.0,
+      "share_any_overtuning": 0.4644,
+      "runs_with_gain": 253.0,
+      "median_rel_overtuning": 0.0,
+      "share_rel_below_0.1": 0.6443,
+      "share_severe_rel_ge_1": 0.1542,
+      "share_final_worse_than_default": 0.2822,
+      "mean_overtuning": 0.0029
+    },
+    {
+      "optimizer": "random",
+      "metric": "logloss",
+      "runs": 450.0,
+      "share_any_overtuning": 0.5844,
+      "runs_with_gain": 333.0,
+      "median_rel_overtuning": 0.0039,
+      "share_rel_below_0.1": 0.6727,
+      "share_severe_rel_ge_1": 0.0871,
+      "share_final_worse_than_default": 0.2467,
+      "mean_overtuning": 0.0407
+    }
+  ]
+}

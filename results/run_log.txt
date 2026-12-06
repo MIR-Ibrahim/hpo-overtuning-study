@@ -1,0 +1,7 @@
+225 jobs, 50 evaluations each
+[Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+[Parallel(n_jobs=2)]: Done  14 tasks      | elapsed: 12.5min
+[Parallel(n_jobs=2)]: Done  68 tasks      | elapsed: 34.8min
+[Parallel(n_jobs=2)]: Done 158 tasks      | elapsed: 48.6min
+[Parallel(n_jobs=2)]: Done 225 out of 225 | elapsed: 53.4min finished
+finished 225 jobs in 53.4 min

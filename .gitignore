@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+results/quick/
+# never commit credentials or model weights
+kaggle.json
+*.h5
+*.keras
+.env
