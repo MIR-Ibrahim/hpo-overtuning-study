@@ -2,7 +2,7 @@
 
 A small benchmark study of **overtuning**: tuning keeps lowering the validation loss, but the configuration it ends up with generalises *worse* than one it had already found. The study asks how often this happens, and how strongly it depends on dataset size, the resampling scheme used for validation, the learner and the optimiser.
 
-**Status:** first results, December 2026; work in progress. Muhammad Ibrahim.
+**Status:** version 1 complete (December 2026); possible extensions are listed under *Limitations and next steps*. Muhammad Ibrahim.
 
 ## Why this question
 
@@ -26,7 +26,7 @@ Random search validates the **same** sequence of configurations under all three 
 
 **Definitions** (from Schneider et al., 2025). The incumbent after *t* evaluations is the configuration with the lowest validation loss so far. *Overtuning* at step *t* is the incumbent's test loss minus the lowest test loss of any earlier incumbent. *Relative overtuning* divides that by the test improvement over the first incumbent (here the library default); it is only computed when that improvement exceeds 0.001. Relative overtuning ≥ 1 ("severe") means tuning ended up no better than the default.
 
-## First results
+## Results
 
 675 tuning runs: 450 with random search (5 tasks × 3 learners × 10 seeds × 3 schemes) and 225 with Bayesian optimisation (5 seeds), 50 configurations each (33,750 configuration evaluations in total). Unless stated otherwise, numbers are for random search tuned on log-loss.
 
